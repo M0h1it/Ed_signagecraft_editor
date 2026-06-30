@@ -1,0 +1,30 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+build/
+**/build/
+dist/
+**/dist/
+
+# Android
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.*
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
